@@ -5,5 +5,13 @@ The Computer Science department would like a web application that allows student
 
 # Functionality - What the customer wants! 
 * search for job.
+* list all jobs as subset.
+* Authentication
+* Administrative functions
+* User functions
 * see jobs within 100 miles radius.
-* display job listings on a map.
+* display job listings on a map using longitude & latitude.
+* Creation of responses
+* Profiles
+* User/Administrator Analytics
+* access location
