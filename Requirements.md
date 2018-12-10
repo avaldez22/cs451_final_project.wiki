@@ -25,3 +25,11 @@ The Computer Science department would like a web application that allows student
 * should display proper results appear.
 * Updating should not take longer than an hour
 * Users can report bugs/issues
+
+# Performance (how efficient should the system be?)
+
+# Support (how easy should the be to support?)
+
+# Design (design constraints?)
+
+# Implementation (contraints on the way the software is built)
