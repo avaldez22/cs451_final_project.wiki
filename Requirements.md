@@ -22,11 +22,13 @@ The Computer Science department would like a web application that allows student
 
 # Reliability (how reliable should it be?)
 * Result should appear immediately.
-* should display proper results appear.
 * Updating should not take longer than an hour
 * Users can report bugs/issues
 
 # Performance (how efficient should the system be?)
+* should display proper results.
+* should be able to recieve and search data in seconds
+* users should get back their search or item they clicked
 
 # Support (how easy should the be to support?)
 
