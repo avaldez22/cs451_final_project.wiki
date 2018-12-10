@@ -35,3 +35,11 @@ The Computer Science department would like a web application that allows student
 # Design (design constraints?)
 
 # Implementation (contraints on the way the software is built)
+* Django Framework
+* Bootstrap
+* Leaflet
+* Python/Html/Java
+* Geopy
+
+# Interface (interfaces with other systems?)
+
