@@ -13,5 +13,9 @@ The Computer Science department would like a web application that allows student
 * access location
 
 # Usability - What it should look like!
-* see jobs within 100 miles radius.
 * display job listings on a map using longitude & latitude.
+* should have different options for jobs.
+* users should be able to access jobs with click when viewing the page
+* should be able to view distance.
+* should be allowed to view what your location is
+* see jobs within 100 miles radius.
