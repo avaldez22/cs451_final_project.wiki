@@ -20,7 +20,7 @@ The Computer Science department would like a web application that allows student
 * should be allowed to view what your location is
 * see jobs within 100 miles radius.
 
-# Reliability (how reliable the system should be?)
+# Reliability (how reliable should it be?)
 * Result should appear immediately.
 * should display proper results appear.
 * Updating should not take longer than an hour
