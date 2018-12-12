@@ -15,12 +15,12 @@ The Computer Science department would like a web application that allows student
 
 # Usability 
  What should it look like?
-* display job listings on a map using longitude & latitude.
-* should have different options for jobs.
-* users should be able to access jobs with click when viewing the page
-* should be able to view distance.
-* should be allowed to view what your location is
-* see jobs within 100 miles radius.
+* Display job listings on a map using longitude & latitude.
+* Should have different options for jobs.
+* Users should be able to access jobs with click when viewing the page
+* Should be able to view distance.
+* Should be allowed to view what your location is
+* See jobs within 100 miles radius.
 
 # Reliability 
  How reliable should it be?
@@ -30,9 +30,9 @@ The Computer Science department would like a web application that allows student
 
 # Performance  
  How efficient should the system be?
-* should display proper results.
-* should be able to recieve and search data in seconds
-* users should get back their search or item they clicked
+* Should display proper results.
+* Should be able to recieve and search data in seconds
+* Users should get back their search or item they clicked
 
 # Support 
  How easy should the be to support?
