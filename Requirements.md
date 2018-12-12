@@ -50,6 +50,6 @@ The Computer Science department would like a web application that allows student
 
 # Interface 
  Any interfaces with other systems?
-leaflet
-geopy
+* leaflet
+* geopy
 
