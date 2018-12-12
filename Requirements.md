@@ -4,7 +4,7 @@ The Computer Science department would like a web application that allows student
 
 
 # Functionality 
-- what the program should do?
+ What the program should do?
 * Authentication
 * Administrative functions
 * User functions
@@ -14,7 +14,7 @@ The Computer Science department would like a web application that allows student
 * access location
 
 # Usability 
-- What should it look like?
+ What should it look like?
 * display job listings on a map using longitude & latitude.
 * should have different options for jobs.
 * users should be able to access jobs with click when viewing the page
@@ -23,25 +23,25 @@ The Computer Science department would like a web application that allows student
 * see jobs within 100 miles radius.
 
 # Reliability 
-- How reliable should it be?
+ How reliable should it be?
 * Result should appear immediately.
 * Updating should not take longer than an hour
 * Users can report bugs/issues
 
 # Performance  
-- How efficient should the system be?
+ How efficient should the system be?
 * should display proper results.
 * should be able to recieve and search data in seconds
 * users should get back their search or item they clicked
 
 # Support 
-- How easy should the be to support?
+ How easy should the be to support?
 
 # Design 
-- Any design constraints?
+ Any design constraints?
 
 # Implementation 
-- The way the software is built
+ The way the software is built
 * Django Framework
 * Bootstrap
 * Leaflet
@@ -49,7 +49,7 @@ The Computer Science department would like a web application that allows student
 * Geopy
 
 # Interface 
-- Any interfaces with other systems?
+ Any interfaces with other systems?
 leaflet
 geopy
 
